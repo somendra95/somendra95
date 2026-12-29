@@ -5,6 +5,14 @@ Open to entry-level security operations (SOC L1) roles and VAPT internships worl
 
 [LinkedIn](https://www.linkedin.com/in/somendra-58ba90412/) · [TryHackMe](https://tryhackme.com/p/somendra95) · [Root Me lab](https://www.linkedin.com/feed/update/urn:li:activity:7498061111460593664/) · [OhSINT badge](https://www.linkedin.com/feed/update/urn:li:activity:7498257496814350338/)
 
+## Defensive security practice
+
+**[Try the interactive cases](https://somendra95.github.io/defensive-security-practice/)** · [Read the worked examples](https://github.com/somendra95/defensive-security-practice/blob/main/CASEBOOK.md) · [View the project](https://github.com/somendra95/defensive-security-practice)
+
+A workstation stops sending logs. Is it idle, or has monitoring failed? Compare the records, choose a response and write a short handover. The casebook covers five SOC investigations and ten application security reviews aligned with the OWASP Top 10 (2025).
+
+*Independent, AI-assisted practice with fictional data. No platform credit or certification.*
+
 ## Security lab portfolio
 
 | Focus | What I practised in coursework and labs |
